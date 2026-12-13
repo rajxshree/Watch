@@ -1,0 +1,141 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600">
+  <defs>
+    <radialGradient id="bg1" cx="50%" cy="46%" r="65%">
+      <stop offset="0%" stop-color="#262118"/>
+      <stop offset="55%" stop-color="#111114"/>
+      <stop offset="100%" stop-color="#070709"/>
+    </radialGradient>
+    <linearGradient id="goldCase1" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f5df96"/>
+      <stop offset="30%" stop-color="#d4af37"/>
+      <stop offset="65%" stop-color="#9e7818"/>
+      <stop offset="100%" stop-color="#ebd07b"/>
+    </linearGradient>
+    <linearGradient id="goldBezel1" x1="20%" y1="0%" x2="80%" y2="100%">
+      <stop offset="0%" stop-color="#fce9a6"/>
+      <stop offset="45%" stop-color="#c99e2c"/>
+      <stop offset="100%" stop-color="#7c5d12"/>
+    </linearGradient>
+    <radialGradient id="dial1" cx="50%" cy="42%" r="55%">
+      <stop offset="0%" stop-color="#222227"/>
+      <stop offset="70%" stop-color="#101014"/>
+      <stop offset="100%" stop-color="#08080a"/>
+    </radialGradient>
+    <linearGradient id="strap1" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0c0c0f"/>
+      <stop offset="25%" stop-color="#1b1b20"/>
+      <stop offset="50%" stop-color="#222228"/>
+      <stop offset="75%" stop-color="#18181d"/>
+      <stop offset="100%" stop-color="#0a0a0c"/>
+    </linearGradient>
+    <linearGradient id="glass1" x1="15%" y1="10%" x2="75%" y2="85%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.16"/>
+      <stop offset="35%" stop-color="#ffffff" stop-opacity="0.03"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="shadow1" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="18" stdDeviation="18" flood-color="#000000" flood-opacity="0.75"/>
+    </filter>
+  </defs>
+
+  <rect width="600" height="600" fill="url(#bg1)"/>
+  <ellipse cx="300" cy="525" rx="145" ry="22" fill="#000000" opacity="0.65"/>
+
+  <g filter="url(#shadow1)">
+    <!-- Leather Straps -->
+    <rect x="234" y="40" width="132" height="165" rx="14" fill="url(#strap1)" stroke="#2b2b32" stroke-width="1.5"/>
+    <rect x="234" y="395" width="132" height="165" rx="14" fill="url(#strap1)" stroke="#2b2b32" stroke-width="1.5"/>
+    <!-- Stitching & Alligator grain -->
+    <g stroke="#d4af37" stroke-width="1.2" stroke-dasharray="5 5" opacity="0.55">
+      <line x1="248" y1="52" x2="248" y2="180"/>
+      <line x1="352" y1="52" x2="352" y2="180"/>
+      <line x1="248" y1="420" x2="248" y2="548"/>
+      <line x1="352" y1="420" x2="352" y2="548"/>
+    </g>
+    <g stroke="#111114" stroke-width="1.6" opacity="0.85">
+      <path d="M255 80h90M255 110h90M255 140h90M255 460h90M255 490h90M255 520h90"/>
+    </g>
+
+    <!-- Lugs -->
+    <path d="M225 170 L245 142 L265 142 L255 188 Z" fill="url(#goldCase1)"/>
+    <path d="M375 170 L355 142 L335 142 L345 188 Z" fill="url(#goldCase1)"/>
+    <path d="M225 430 L245 458 L265 458 L255 412 Z" fill="url(#goldCase1)"/>
+    <path d="M375 430 L355 458 L335 458 L345 412 Z" fill="url(#goldCase1)"/>
+
+    <!-- Chronograph Pushers & Crown -->
+    <rect x="444" y="218" width="18" height="24" rx="4" transform="rotate(24 444 218)" fill="url(#goldCase1)"/>
+    <rect x="444" y="358" width="18" height="24" rx="4" transform="rotate(-24 444 358)" fill="url(#goldCase1)"/>
+    <rect x="454" y="282" width="20" height="36" rx="5" fill="url(#goldCase1)"/>
+    <line x1="464" y1="286" x2="464" y2="314" stroke="#7c5d12" stroke-width="1.5"/>
+
+    <!-- Outer Gold Case & Bezel -->
+    <circle cx="300" cy="300" r="160" fill="url(#goldCase1)"/>
+    <circle cx="300" cy="300" r="151" fill="url(#goldBezel1)"/>
+    <circle cx="300" cy="300" r="138" fill="url(#dial1)" stroke="#d4af37" stroke-width="1.5"/>
+    <circle cx="300" cy="300" r="130" fill="none" stroke="#d4af37" stroke-width="0.6" stroke-opacity="0.45"/>
+
+    <!-- Minute Track -->
+    <g stroke="#d4af37" stroke-opacity="0.45" stroke-width="1">
+      <line x1="300" y1="173" x2="300" y2="180" transform="rotate(6 300 300)"/>
+      <line x1="300" y1="173" x2="300" y2="180" transform="rotate(12 300 300)"/>
+      <line x1="300" y1="173" x2="300" y2="180" transform="rotate(18 300 300)"/>
+      <line x1="300" y1="173" x2="300" y2="180" transform="rotate(24 300 300)"/>
+      <line x1="300" y1="173" x2="300" y2="180" transform="rotate(36 300 300)"/>
+      <line x1="300" y1="173" x2="300" y2="180" transform="rotate(42 300 300)"/>
+      <line x1="300" y1="173" x2="300" y2="180" transform="rotate(48 300 300)"/>
+      <line x1="300" y1="173" x2="300" y2="180" transform="rotate(54 300 300)"/>
+    </g>
+
+    <!-- 12 Gold Baton Indices -->
+    <g fill="url(#goldCase1)">
+      <rect x="294" y="176" width="5" height="20" rx="1"/>
+      <rect x="301" y="176" width="5" height="20" rx="1"/>
+      <rect x="297.5" y="176" width="5" height="16" rx="1" transform="rotate(30 300 300)"/>
+      <rect x="297.5" y="176" width="5" height="16" rx="1" transform="rotate(60 300 300)"/>
+      <rect x="297.5" y="176" width="5" height="16" rx="1" transform="rotate(90 300 300)"/>
+      <rect x="297.5" y="176" width="5" height="16" rx="1" transform="rotate(120 300 300)"/>
+      <rect x="297.5" y="176" width="5" height="16" rx="1" transform="rotate(150 300 300)"/>
+      <rect x="297.5" y="176" width="5" height="16" rx="1" transform="rotate(180 300 300)"/>
+      <rect x="297.5" y="176" width="5" height="16" rx="1" transform="rotate(210 300 300)"/>
+      <rect x="297.5" y="176" width="5" height="16" rx="1" transform="rotate(240 300 300)"/>
+      <rect x="297.5" y="176" width="5" height="16" rx="1" transform="rotate(270 300 300)"/>
+      <rect x="297.5" y="176" width="5" height="16" rx="1" transform="rotate(300 300 300)"/>
+      <rect x="297.5" y="176" width="5" height="16" rx="1" transform="rotate(330 300 300)"/>
+    </g>
+
+    <!-- Brand & Chronograph Subdials -->
+    <text x="300" y="232" text-anchor="middle" fill="#e8cc6e" font-family="Georgia, serif" font-size="11" letter-spacing="3.5">TIMECRAFT</text>
+    <text x="300" y="245" text-anchor="middle" fill="#a8a29e" font-family="sans-serif" font-size="7" letter-spacing="2">CHRONOGRAPH</text>
+
+    <!-- Left Subdial (9 o'clock) -->
+    <circle cx="242" cy="300" r="32" fill="#0b0b0e" stroke="#d4af37" stroke-width="1.3"/>
+    <circle cx="242" cy="300" r="25" fill="none" stroke="#d4af37" stroke-width="0.6" stroke-dasharray="2 3"/>
+    <line x1="242" y1="300" x2="242" y2="276" stroke="#e8cc6e" stroke-width="1.8" stroke-linecap="round"/>
+    <circle cx="242" cy="300" r="3" fill="#d4af37"/>
+
+    <!-- Right Subdial (3 o'clock) -->
+    <circle cx="358" cy="300" r="32" fill="#0b0b0e" stroke="#d4af37" stroke-width="1.3"/>
+    <circle cx="358" cy="300" r="25" fill="none" stroke="#d4af37" stroke-width="0.6" stroke-dasharray="2 3"/>
+    <line x1="358" y1="300" x2="374" y2="287" stroke="#e8cc6e" stroke-width="1.8" stroke-linecap="round"/>
+    <circle cx="358" cy="300" r="3" fill="#d4af37"/>
+
+    <!-- Bottom Subdial (6 o'clock) -->
+    <circle cx="300" cy="358" r="32" fill="#0b0b0e" stroke="#d4af37" stroke-width="1.3"/>
+    <circle cx="300" cy="358" r="25" fill="none" stroke="#d4af37" stroke-width="0.6" stroke-dasharray="2 3"/>
+    <line x1="300" y1="358" x2="285" y2="371" stroke="#e8cc6e" stroke-width="1.8" stroke-linecap="round"/>
+    <circle cx="300" cy="358" r="3" fill="#d4af37"/>
+
+    <!-- Date Window -->
+    <rect x="331" y="339" width="22" height="16" rx="2" fill="#18181d" stroke="#d4af37" stroke-width="1"/>
+    <text x="342" y="350.5" text-anchor="middle" fill="#f9f8f4" font-family="sans-serif" font-size="9.5" font-weight="600">18</text>
+
+    <!-- Main Hands (10:10) -->
+    <polygon points="300,300 293,292 246,248 297,298" fill="url(#goldCase1)"/>
+    <polygon points="300,300 307,294 374,232 303,302" fill="#f9f8f4"/>
+    <line x1="300" y1="322" x2="300" y2="188" stroke="#d4af37" stroke-width="1.6" transform="rotate(24 300 300)"/>
+    <circle cx="300" cy="300" r="7" fill="url(#goldCase1)" stroke="#111114" stroke-width="1.5"/>
+
+    <!-- Sapphire Specular Reflection -->
+    <path d="M180 235 A135 135 0 0 1 395 200 L215 395 A135 135 0 0 1 180 235 Z" fill="url(#glass1)"/>
+  </g>
+</svg>

@@ -1,0 +1,528 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta
+    name="description"
+    content="TIMECRAFT — Premium luxury, sports, and classic wristwatches crafted with timeless style and perfect precision."
+  />
+  <title>TIMECRAFT | Timeless Style. Perfect Precision.</title>
+
+  <!-- Google Fonts for Luxury Editorial & Modern UI Typography -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- =========================================================
+       NAVIGATION BAR
+       ========================================================= -->
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <!-- Brand Logo -->
+      <a href="#home" class="brand-logo" aria-label="TIMECRAFT Home">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <circle cx="16" cy="16" r="13" stroke="currentColor" stroke-width="1.5" />
+            <circle cx="16" cy="16" r="9.5" stroke="currentColor" stroke-width="0.9" stroke-opacity="0.55" />
+            <path d="M16 8.5V16L21 19" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+            <circle cx="16" cy="16" r="1.4" fill="currentColor" />
+          </svg>
+        </span>
+        <span class="brand-name">TIMECRAFT</span>
+      </a>
+
+      <!-- Desktop Navigation Links -->
+      <nav class="main-nav" id="main-nav" aria-label="Primary Navigation">
+        <ul class="nav-list">
+          <li><a href="#home" class="nav-link active">Home</a></li>
+          <li><a href="#collections" class="nav-link">Collections</a></li>
+          <li><a href="#about" class="nav-link">About</a></li>
+          <li><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+
+      <!-- Header Actions: Cart Button & Mobile Menu Toggle -->
+      <div class="header-actions">
+        <button
+          type="button"
+          class="cart-toggle-btn"
+          id="open-cart-btn"
+          aria-label="Open shopping cart"
+          aria-controls="cart-drawer"
+          aria-expanded="false"
+        >
+          <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true">
+            <path d="M6 7h12l-1 13H7L6 7z" stroke-linejoin="round" />
+            <path d="M9 7V5a3 3 0 0 1 6 0v2" stroke-linecap="round" />
+          </svg>
+          <span class="cart-label">Cart</span>
+          <span class="cart-badge" id="cart-count">0</span>
+        </button>
+
+        <button
+          type="button"
+          class="mobile-menu-btn"
+          id="mobile-menu-btn"
+          aria-label="Toggle navigation menu"
+          aria-controls="main-nav"
+          aria-expanded="false"
+        >
+          <span class="menu-line"></span>
+          <span class="menu-line"></span>
+          <span class="menu-line"></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- =========================================================
+         HERO SECTION
+         ========================================================= -->
+    <section class="hero" id="home">
+      <div class="hero-media" aria-hidden="true">
+        <img
+          src="images/hero-watch.jpg"
+          alt="Luxury mechanical gold and black wristwatch"
+          class="hero-bg-img"
+        />
+        <div class="hero-overlay"></div>
+      </div>
+
+      <div class="container hero-content">
+        <p class="hero-eyebrow">Haute Horlogerie &bull; Crafted in Limited Editions</p>
+        <h1 class="hero-title">TIMELESS STYLE. PERFECT PRECISION.</h1>
+        <p class="hero-description">
+          Discover signature mechanical and chronograph timepieces sculpted from
+          sapphire crystal, surgical-grade steel, and 18k gold accents—engineered
+          for enduring elegance on every wrist.
+        </p>
+        <div class="hero-actions">
+          <a href="#collections" class="btn btn-gold">Explore Collection</a>
+          <a href="#about" class="btn btn-outline-light">Our Craftsmanship</a>
+        </div>
+
+        <div class="hero-highlights" aria-label="Brand assurances">
+          <div class="highlight-item">
+            <span class="highlight-value">Sapphire</span>
+            <span class="highlight-label">Anti-Reflective Glass</span>
+          </div>
+          <div class="highlight-divider" aria-hidden="true"></div>
+          <div class="highlight-item">
+            <span class="highlight-value">5 Years</span>
+            <span class="highlight-label">International Warranty</span>
+          </div>
+          <div class="highlight-divider" aria-hidden="true"></div>
+          <div class="highlight-item">
+            <span class="highlight-value">Insured</span>
+            <span class="highlight-label">Pan-India Express Delivery</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         PRODUCT CATEGORIES SECTION
+         ========================================================= -->
+    <section class="categories-section section-padding" id="categories" aria-labelledby="categories-heading">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker">Curated Worlds</span>
+          <h2 class="section-title" id="categories-heading">Explore By Category</h2>
+          <p class="section-subtitle">
+            Three distinct horological silhouettes tailored for black-tie evenings,
+            high-octane pursuits, and effortless everyday refinement.
+          </p>
+        </div>
+
+        <div class="categories-grid">
+          <!-- Category 1: Luxury Watches -->
+          <button type="button" class="category-card" data-category-select="Luxury Watches">
+            <div class="category-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                <path d="M12 2l2.4 4.8L20 8l-4 3.9.9 5.6L12 15l-4.9 2.5.9-5.6L4 8l5.6-1.2L12 2z" stroke-linejoin="round" />
+              </svg>
+            </div>
+            <div class="category-body">
+              <h3>Luxury Watches</h3>
+              <p>18k gold accents, skeletonized calibres, and grand complications.</p>
+              <span class="category-cta">View Luxury &rarr;</span>
+            </div>
+          </button>
+
+          <!-- Category 2: Sports Watches -->
+          <button type="button" class="category-card" data-category-select="Sports Watches">
+            <div class="category-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                <circle cx="12" cy="13" r="8" />
+                <path d="M12 9v4l2.5 2.5M9.5 3h5M12 3v2" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+            </div>
+            <div class="category-body">
+              <h3>Sports Watches</h3>
+              <p>300m dive durability, titanium cases, and precision tachymeters.</p>
+              <span class="category-cta">View Sports &rarr;</span>
+            </div>
+          </button>
+
+          <!-- Category 3: Classic Watches -->
+          <button type="button" class="category-card" data-category-select="Classic Watches">
+            <div class="category-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                <circle cx="12" cy="12" r="8" />
+                <path d="M12 7v5l3 2" stroke-linecap="round" stroke-linejoin="round" />
+                <path d="M9 2h6M9 22h6" stroke-linecap="round" />
+              </svg>
+            </div>
+            <div class="category-body">
+              <h3>Classic Watches</h3>
+              <p>Ultra-thin dress profiles with crisp ivory and obsidian dials.</p>
+              <span class="category-cta">View Classic &rarr;</span>
+            </div>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         FEATURED WATCHES SECTION
+         ========================================================= -->
+    <section class="collections-section section-padding" id="collections" aria-labelledby="collections-heading">
+      <div class="container">
+        <div class="collections-top">
+          <div class="section-header section-header-left">
+            <span class="section-kicker">Signature Collection</span>
+            <h2 class="section-title" id="collections-heading">Featured Watches</h2>
+            <p class="section-subtitle">
+              Hand-assembled timepieces calibrated for lifelong accuracy.
+            </p>
+          </div>
+
+          <!-- Category Filter Tabs -->
+          <div class="filter-tabs" role="tablist" aria-label="Filter watches by category">
+            <button type="button" class="filter-btn active" data-filter="All" role="tab" aria-selected="true">
+              All
+            </button>
+            <button type="button" class="filter-btn" data-filter="Luxury Watches" role="tab" aria-selected="false">
+              Luxury Watches
+            </button>
+            <button type="button" class="filter-btn" data-filter="Sports Watches" role="tab" aria-selected="false">
+              Sports Watches
+            </button>
+            <button type="button" class="filter-btn" data-filter="Classic Watches" role="tab" aria-selected="false">
+              Classic Watches
+            </button>
+          </div>
+        </div>
+
+        <!-- Product Grid (populated dynamically by script.js) -->
+        <div class="products-grid" id="products-grid" aria-live="polite"></div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         ABOUT SECTION
+         ========================================================= -->
+    <section class="about-section section-padding" id="about" aria-labelledby="about-heading">
+      <div class="container about-grid">
+        <div class="about-story">
+          <span class="section-kicker">The TIMECRAFT Heritage</span>
+          <h2 class="section-title" id="about-heading">
+            Built Around Quality, Design &amp; Mechanical Precision
+          </h2>
+          <p class="about-lead">
+            At TIMECRAFT, every watch begins as an architectural study in proportion
+            and balance. We unite timeless black, ivory, and gold aesthetics with
+            modern horological engineering.
+          </p>
+          <p class="about-text">
+            Each timepiece undergoes a 240-hour multi-position inspection, pairing
+            scratch-resistant sapphire crystals and finely brushed 316L stainless steel
+            or Grade-5 titanium with regulated automatic and chronograph movements.
+            Whether worn at a formal gala or across continents, a TIMECRAFT watch is
+            built to mark every milestone with quiet authority.
+          </p>
+          <a href="#collections" class="btn btn-gold">Discover Your Timepiece</a>
+        </div>
+
+        <div class="about-pillars">
+          <article class="pillar-card">
+            <span class="pillar-number">01</span>
+            <h3>Uncompromising Quality</h3>
+            <p>
+              Crafted using surgical-grade steel, 18k gold finishes, Italian calfskin
+              straps, and double-domed sapphire crystal.
+            </p>
+          </article>
+
+          <article class="pillar-card">
+            <span class="pillar-number">02</span>
+            <h3>Architectural Design</h3>
+            <p>
+              Clean bevels, sunburst dials, and balanced indices create effortless
+              legibility from boardroom to evening wear.
+            </p>
+          </article>
+
+          <article class="pillar-card">
+            <span class="pillar-number">03</span>
+            <h3>Certified Precision</h3>
+            <p>
+              High-beat movements regulated to strict tolerances ensure dependable
+              timekeeping day after day.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         CONTACT SECTION
+         ========================================================= -->
+    <section class="contact-section section-padding" id="contact" aria-labelledby="contact-heading">
+      <div class="container contact-grid">
+        <div class="contact-info">
+          <span class="section-kicker">Private Concierge</span>
+          <h2 class="section-title" id="contact-heading">Get in Touch</h2>
+          <p class="contact-lead">
+            Have a question about sizing, movement care, or a bespoke timepiece
+            consultation? Our horology specialists are ready to assist you.
+          </p>
+
+          <ul class="contact-details">
+            <li>
+              <span class="contact-detail-label">Flagship Salon</span>
+              <span class="contact-detail-value">42 Kala Ghoda Heritage Lane, Fort, Mumbai 400001</span>
+            </li>
+            <li>
+              <span class="contact-detail-label">Concierge Email</span>
+              <span class="contact-detail-value">rajashree@gmail.com</span>
+            </li>
+            <li>
+              <span class="contact-detail-label">Private Appointments</span>
+              <span class="contact-detail-value">Monday – Saturday, 10:30 AM – 8:00 PM IST</span>
+            </li>
+          </ul>
+        </div>
+
+        <div class="contact-form-card">
+          <form id="contact-form" class="contact-form" novalidate>
+            <div class="form-group">
+              <label for="contact-name">Name</label>
+              <input
+                type="text"
+                id="contact-name"
+                name="name"
+                placeholder="Enter your full name"
+                required
+              />
+            </div>
+
+            <div class="form-group">
+              <label for="contact-email">Email</label>
+              <input
+                type="email"
+                id="contact-email"
+                name="email"
+                placeholder="you@example.com"
+                required
+              />
+            </div>
+
+            <div class="form-group">
+              <label for="contact-message">Message</label>
+              <textarea
+                id="contact-message"
+                name="message"
+                rows="4"
+                placeholder="Tell us which timepiece or service you are interested in..."
+                required
+              ></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-gold btn-full">Send Message</button>
+
+            <p class="form-feedback" id="contact-feedback" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- =========================================================
+       FOOTER
+       ========================================================= -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <a href="#home" class="brand-logo footer-logo">
+          <span class="brand-mark" aria-hidden="true">
+            <svg viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <circle cx="16" cy="16" r="13" stroke="currentColor" stroke-width="1.5" />
+              <circle cx="16" cy="16" r="9.5" stroke="currentColor" stroke-width="0.9" stroke-opacity="0.55" />
+              <path d="M16 8.5V16L21 19" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+              <circle cx="16" cy="16" r="1.4" fill="currentColor" />
+            </svg>
+          </span>
+          <span class="brand-name">TIMECRAFT</span>
+        </a>
+        <p class="footer-tagline">
+          Timeless style and perfect precision, crafted for collectors and everyday connoisseurs.
+        </p>
+      </div>
+
+      <div class="footer-links">
+        <h3>Quick Links</h3>
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#collections">Collections</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-social">
+        <h3>Follow Us</h3>
+        <div class="social-icons">
+          <a href="#contact" class="social-link" aria-label="Instagram">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7">
+              <rect x="3" y="3" width="18" height="18" rx="5" />
+              <circle cx="12" cy="12" r="4" />
+              <circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none" />
+            </svg>
+          </a>
+          <a href="#contact" class="social-link" aria-label="X (Twitter)">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7">
+              <path d="M4 4l16 16M20 4L4 20" stroke-linecap="round" />
+            </svg>
+          </a>
+          <a href="#contact" class="social-link" aria-label="Facebook">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7">
+              <path d="M15 3h-3a4 4 0 0 0-4 4v3H5v4h3v7h4v-7h3l1-4h-4V7a1 1 0 0 1 1-1h3V3z" stroke-linejoin="round" />
+            </svg>
+          </a>
+          <a href="#contact" class="social-link" aria-label="YouTube">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7">
+              <rect x="2.5" y="5.5" width="19" height="13" rx="3.5" />
+              <path d="M10 9.5l5.5 2.5-5.5 2.5V9.5z" fill="currentColor" stroke="none" />
+            </svg>
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <div class="container footer-bottom-inner">
+        <p>&copy; <span id="footer-year">2026</span> TIMECRAFT Horology Pvt. Ltd. All rights reserved.</p>
+        <p class="footer-note">Crafted with precision in black, ivory &amp; gold.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- =========================================================
+       WATCH DETAILS MODAL
+       ========================================================= -->
+  <div class="modal-backdrop" id="product-modal" hidden>
+    <div
+      class="modal-dialog"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="modal-watch-name"
+    >
+      <button type="button" class="modal-close-btn" id="close-modal-btn" aria-label="Close watch details">
+        &times;
+      </button>
+
+      <div class="modal-body">
+        <div class="modal-image-wrap">
+          <img id="modal-watch-image" src="" alt="" />
+        </div>
+
+        <div class="modal-info">
+          <span class="modal-category" id="modal-watch-category"></span>
+          <h2 class="modal-title" id="modal-watch-name"></h2>
+
+          <div class="modal-meta">
+            <span class="modal-price" id="modal-watch-price"></span>
+            <span class="modal-rating" id="modal-watch-rating"></span>
+          </div>
+
+          <p class="modal-description" id="modal-watch-description"></p>
+
+          <dl class="modal-specs" id="modal-watch-specs"></dl>
+
+          <div class="modal-actions">
+            <button type="button" class="btn btn-gold btn-full" id="modal-add-cart-btn">
+              Add to Cart
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- =========================================================
+       SHOPPING CART DRAWER
+       ========================================================= -->
+  <div class="cart-backdrop" id="cart-backdrop" hidden></div>
+
+  <aside
+    class="cart-drawer"
+    id="cart-drawer"
+    role="dialog"
+    aria-modal="true"
+    aria-label="Shopping Cart"
+    aria-hidden="true"
+  >
+    <div class="cart-header">
+      <div>
+        <h2>Your Cart</h2>
+        <p class="cart-header-count"><span id="drawer-item-count">0</span> items selected</p>
+      </div>
+      <button type="button" class="cart-close-btn" id="close-cart-btn" aria-label="Close shopping cart">
+        &times;
+      </button>
+    </div>
+
+    <div class="cart-items" id="cart-items">
+      <!-- Populated dynamically by script.js -->
+    </div>
+
+    <div class="cart-footer" id="cart-footer">
+      <div class="cart-summary-row">
+        <span>Subtotal</span>
+        <span id="cart-subtotal">₹0</span>
+      </div>
+      <div class="cart-summary-row">
+        <span>Insured Delivery</span>
+        <span class="gold-text">Complimentary</span>
+      </div>
+      <div class="cart-summary-row cart-total-row">
+        <span>Total</span>
+        <span id="cart-total">₹0</span>
+      </div>
+
+      <div class="cart-footer-actions">
+        <button type="button" class="btn btn-gold btn-full" id="checkout-btn">
+          Proceed to Checkout
+        </button>
+        <button type="button" class="btn btn-ghost btn-full" id="clear-cart-btn">
+          Clear Cart
+        </button>
+      </div>
+    </div>
+  </aside>
+
+  <!-- Toast Notification -->
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
