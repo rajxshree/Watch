@@ -1,0 +1,101 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600">
+  <defs>
+    <radialGradient id="bg4" cx="50%" cy="46%" r="65%">
+      <stop offset="0%" stop-color="#221b18"/>
+      <stop offset="55%" stop-color="#111115"/>
+      <stop offset="100%" stop-color="#060608"/>
+    </radialGradient>
+    <linearGradient id="pvd4" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#3f3f46"/>
+      <stop offset="45%" stop-color="#18181b"/>
+      <stop offset="100%" stop-color="#27272a"/>
+    </linearGradient>
+    <linearGradient id="gold4" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fae5a5"/>
+      <stop offset="50%" stop-color="#d4af37"/>
+      <stop offset="100%" stop-color="#8c6914"/>
+    </linearGradient>
+    <linearGradient id="glass4" x1="15%" y1="10%" x2="80%" y2="85%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.14"/>
+      <stop offset="40%" stop-color="#ffffff" stop-opacity="0.02"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="shadow4" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="18" stdDeviation="18" flood-color="#000000" flood-opacity="0.75"/>
+    </filter>
+  </defs>
+
+  <rect width="600" height="600" fill="url(#bg4)"/>
+  <ellipse cx="300" cy="525" rx="145" ry="22" fill="#000000" opacity="0.65"/>
+
+  <g filter="url(#shadow4)">
+    <!-- Perforated Rally Strap -->
+    <rect x="234" y="42" width="132" height="160" rx="14" fill="#16161a" stroke="#2e2e36" stroke-width="1.5"/>
+    <rect x="234" y="398" width="132" height="160" rx="14" fill="#16161a" stroke="#2e2e36" stroke-width="1.5"/>
+    <g fill="#08080a" stroke="#2a2a32" stroke-width="1">
+      <circle cx="272" cy="84" r="9"/><circle cx="328" cy="84" r="9"/>
+      <circle cx="272" cy="122" r="9"/><circle cx="328" cy="122" r="9"/>
+      <circle cx="272" cy="478" r="9"/><circle cx="328" cy="478" r="9"/>
+      <circle cx="272" cy="516" r="9"/><circle cx="328" cy="516" r="9"/>
+    </g>
+
+    <!-- Lugs & Racing Pushers -->
+    <path d="M222 172 L240 144 L268 144 L258 188 Z" fill="url(#pvd4)"/>
+    <path d="M378 172 L360 144 L332 144 L342 188 Z" fill="url(#pvd4)"/>
+    <path d="M222 428 L240 456 L268 456 L258 412 Z" fill="url(#pvd4)"/>
+    <path d="M378 428 L360 456 L332 456 L342 412 Z" fill="url(#pvd4)"/>
+
+    <rect x="444" y="216" width="20" height="24" rx="3" transform="rotate(25 444 216)" fill="url(#gold4)"/>
+    <rect x="444" y="360" width="20" height="24" rx="3" transform="rotate(-25 444 360)" fill="url(#gold4)"/>
+    <rect x="454" y="280" width="20" height="40" rx="5" fill="url(#pvd4)" stroke="url(#gold4)" stroke-width="1.5"/>
+
+    <!-- Case & Tachymeter Bezel -->
+    <circle cx="300" cy="300" r="160" fill="url(#pvd4)" stroke="#52525b" stroke-width="1.5"/>
+    <circle cx="300" cy="300" r="153" fill="#0d0d10" stroke="url(#gold4)" stroke-width="2.5"/>
+    <text x="372" y="176" text-anchor="middle" fill="#e8cc6e" font-family="sans-serif" font-size="9" font-weight="700" transform="rotate(28 372 176)">TACHYMETER</text>
+    <text x="442" y="303" text-anchor="middle" fill="#e8cc6e" font-family="sans-serif" font-size="11" font-weight="700">240</text>
+    <text x="300" y="445" text-anchor="middle" fill="#e8cc6e" font-family="sans-serif" font-size="11" font-weight="700">120</text>
+    <text x="158" y="303" text-anchor="middle" fill="#e8cc6e" font-family="sans-serif" font-size="11" font-weight="700">90</text>
+
+    <!-- Carbon-Textured Racing Dial -->
+    <circle cx="300" cy="300" r="130" fill="#121216" stroke="#d4af37" stroke-width="1.2"/>
+    <g fill="#f9f8f4">
+      <rect x="297" y="176" width="6" height="16" rx="1"/>
+      <rect x="297" y="176" width="6" height="14" rx="1" transform="rotate(30 300 300)"/>
+      <rect x="297" y="176" width="6" height="14" rx="1" transform="rotate(60 300 300)"/>
+      <rect x="297" y="176" width="6" height="14" rx="1" transform="rotate(90 300 300)"/>
+      <rect x="297" y="176" width="6" height="14" rx="1" transform="rotate(120 300 300)"/>
+      <rect x="297" y="176" width="6" height="14" rx="1" transform="rotate(150 300 300)"/>
+      <rect x="297" y="176" width="6" height="14" rx="1" transform="rotate(180 300 300)"/>
+      <rect x="297" y="176" width="6" height="14" rx="1" transform="rotate(210 300 300)"/>
+      <rect x="297" y="176" width="6" height="14" rx="1" transform="rotate(240 300 300)"/>
+      <rect x="297" y="176" width="6" height="14" rx="1" transform="rotate(270 300 300)"/>
+      <rect x="297" y="176" width="6" height="14" rx="1" transform="rotate(300 300 300)"/>
+      <rect x="297" y="176" width="6" height="14" rx="1" transform="rotate(330 300 300)"/>
+    </g>
+
+    <text x="300" y="232" text-anchor="middle" fill="#e8cc6e" font-family="Georgia, serif" font-size="11" letter-spacing="3.5">TIMECRAFT</text>
+    <text x="300" y="245" text-anchor="middle" fill="#9ca3af" font-family="sans-serif" font-size="7" letter-spacing="2">VELOCITY GT</text>
+
+    <!-- Tri-Compax Racing Subdials -->
+    <circle cx="242" cy="300" r="30" fill="#09090b" stroke="#d4af37" stroke-width="1.6"/>
+    <line x1="242" y1="300" x2="228" y2="286" stroke="#d4af37" stroke-width="2" stroke-linecap="round"/>
+    <circle cx="242" cy="300" r="3" fill="#d4af37"/>
+
+    <circle cx="358" cy="300" r="30" fill="#09090b" stroke="#d4af37" stroke-width="1.6"/>
+    <line x1="358" y1="300" x2="358" y2="278" stroke="#f9f8f4" stroke-width="2" stroke-linecap="round"/>
+    <circle cx="358" cy="300" r="3" fill="#d4af37"/>
+
+    <circle cx="300" cy="358" r="30" fill="#09090b" stroke="#d4af37" stroke-width="1.6"/>
+    <line x1="300" y1="358" x2="316" y2="370" stroke="#dc2626" stroke-width="2" stroke-linecap="round"/>
+    <circle cx="300" cy="358" r="3" fill="#d4af37"/>
+
+    <!-- Main Hands -->
+    <line x1="300" y1="300" x2="250" y2="250" stroke="#f9f8f4" stroke-width="6.5" stroke-linecap="round"/>
+    <line x1="300" y1="300" x2="374" y2="230" stroke="#f9f8f4" stroke-width="4.5" stroke-linecap="round"/>
+    <line x1="300" y1="324" x2="300" y2="184" stroke="#d4af37" stroke-width="2" transform="rotate(35 300 300)"/>
+    <circle cx="300" cy="300" r="7" fill="url(#gold4)" stroke="#09090b" stroke-width="1.5"/>
+
+    <path d="M185 238 A130 130 0 0 1 390 205 L218 390 A130 130 0 0 1 185 238 Z" fill="url(#glass4)"/>
+  </g>
+</svg>

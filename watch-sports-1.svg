@@ -1,0 +1,108 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600">
+  <defs>
+    <radialGradient id="bg3" cx="50%" cy="46%" r="65%">
+      <stop offset="0%" stop-color="#1b2028"/>
+      <stop offset="55%" stop-color="#0f1115"/>
+      <stop offset="100%" stop-color="#060709"/>
+    </radialGradient>
+    <linearGradient id="titanium3" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#9ca3af"/>
+      <stop offset="35%" stop-color="#6b7280"/>
+      <stop offset="70%" stop-color="#374151"/>
+      <stop offset="100%" stop-color="#9ca3af"/>
+    </linearGradient>
+    <linearGradient id="gold3" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f7e3a1"/>
+      <stop offset="50%" stop-color="#d4af37"/>
+      <stop offset="100%" stop-color="#9e7818"/>
+    </linearGradient>
+    <linearGradient id="glass3" x1="15%" y1="10%" x2="75%" y2="85%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.14"/>
+      <stop offset="40%" stop-color="#ffffff" stop-opacity="0.02"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="shadow3" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="18" stdDeviation="18" flood-color="#000000" flood-opacity="0.75"/>
+    </filter>
+  </defs>
+
+  <rect width="600" height="600" fill="url(#bg3)"/>
+  <ellipse cx="300" cy="525" rx="145" ry="22" fill="#000000" opacity="0.65"/>
+
+  <g filter="url(#shadow3)">
+    <!-- Integrated Titanium 3-Link Bracelet -->
+    <g fill="url(#titanium3)" stroke="#1f2937" stroke-width="1.5">
+      <rect x="232" y="42" width="136" height="36" rx="4"/>
+      <rect x="232" y="80" width="136" height="36" rx="4"/>
+      <rect x="232" y="118" width="136" height="36" rx="4"/>
+      <rect x="232" y="446" width="136" height="36" rx="4"/>
+      <rect x="232" y="484" width="136" height="36" rx="4"/>
+      <rect x="232" y="522" width="136" height="36" rx="4"/>
+    </g>
+    <!-- Center brushed links -->
+    <g fill="#4b5563" opacity="0.55">
+      <rect x="275" y="42" width="50" height="112"/>
+      <rect x="275" y="446" width="50" height="112"/>
+    </g>
+
+    <!-- Lugs & Crown Guards -->
+    <path d="M220 175 L234 148 L366 148 L380 175 Z" fill="url(#titanium3)"/>
+    <path d="M220 425 L234 452 L366 452 L380 425 Z" fill="url(#titanium3)"/>
+    <path d="M446 266 L464 274 L464 326 L446 334 Z" fill="url(#titanium3)"/>
+    <rect x="458" y="282" width="18" height="36" rx="4" fill="url(#gold3)"/>
+
+    <!-- Case & Unidirectional Dive Bezel -->
+    <circle cx="300" cy="300" r="162" fill="url(#titanium3)"/>
+    <circle cx="300" cy="300" r="154" fill="#101216" stroke="url(#gold3)" stroke-width="2"/>
+    <!-- Bezel 12-o'clock Pip & Numerals -->
+    <polygon points="300,152 293,166 307,166" fill="#d4af37"/>
+    <circle cx="300" cy="159" r="3" fill="#fef3c7"/>
+    <text x="435" y="305" text-anchor="middle" fill="#e8cc6e" font-family="sans-serif" font-size="15" font-weight="700">15</text>
+    <text x="300" y="446" text-anchor="middle" fill="#e8cc6e" font-family="sans-serif" font-size="15" font-weight="700">30</text>
+    <text x="165" y="305" text-anchor="middle" fill="#e8cc6e" font-family="sans-serif" font-size="15" font-weight="700">45</text>
+
+    <!-- Dial -->
+    <circle cx="300" cy="300" r="126" fill="#0d1117" stroke="#374151" stroke-width="1.5"/>
+    <!-- Subtle wave lines -->
+    <g stroke="#1e293b" stroke-width="1.2" fill="none">
+      <path d="M190 270 Q245 258 300 270 T410 270"/>
+      <path d="M185 300 Q245 288 300 300 T415 300"/>
+      <path d="M190 330 Q245 318 300 330 T410 330"/>
+    </g>
+
+    <!-- Luminous Dive Indices -->
+    <polygon points="292,184 308,184 300,204" fill="#f8fafc" stroke="#d4af37" stroke-width="1.5"/>
+    <rect x="295" y="394" width="10" height="22" rx="2" fill="#f8fafc" stroke="#d4af37" stroke-width="1.5"/>
+    <rect x="184" y="295" width="22" height="10" rx="2" fill="#f8fafc" stroke="#d4af37" stroke-width="1.5"/>
+    <g fill="#f8fafc" stroke="#d4af37" stroke-width="1.4">
+      <circle cx="300" cy="192" r="6" transform="rotate(30 300 300)"/>
+      <circle cx="300" cy="192" r="6" transform="rotate(60 300 300)"/>
+      <circle cx="300" cy="192" r="6" transform="rotate(120 300 300)"/>
+      <circle cx="300" cy="192" r="6" transform="rotate(150 300 300)"/>
+      <circle cx="300" cy="192" r="6" transform="rotate(210 300 300)"/>
+      <circle cx="300" cy="192" r="6" transform="rotate(240 300 300)"/>
+      <circle cx="300" cy="192" r="6" transform="rotate(300 300 300)"/>
+      <circle cx="300" cy="192" r="6" transform="rotate(330 300 300)"/>
+    </g>
+
+    <!-- Date Window at 3 o'clock -->
+    <rect x="382" y="290" width="26" height="20" rx="2" fill="#18181d" stroke="#d4af37" stroke-width="1.4"/>
+    <text x="395" y="304" text-anchor="middle" fill="#ffffff" font-family="sans-serif" font-size="11" font-weight="700">13</text>
+
+    <!-- Dial Text -->
+    <text x="300" y="242" text-anchor="middle" fill="#e8cc6e" font-family="Georgia, serif" font-size="11" letter-spacing="3.5">TIMECRAFT</text>
+    <text x="300" y="356" text-anchor="middle" fill="#9ca3af" font-family="sans-serif" font-size="8.5" letter-spacing="2">APEX 300M</text>
+
+    <!-- Bold Dive Hands -->
+    <path d="M300 300 L254 256" stroke="#d4af37" stroke-width="9" stroke-linecap="round"/>
+    <path d="M300 300 L258 260" stroke="#f8fafc" stroke-width="4" stroke-linecap="round"/>
+    <path d="M300 300 L372 230" stroke="#d4af37" stroke-width="6.5" stroke-linecap="round"/>
+    <path d="M300 300 L368 234" stroke="#f8fafc" stroke-width="3" stroke-linecap="round"/>
+    <line x1="300" y1="322" x2="300" y2="190" stroke="#d4af37" stroke-width="2" transform="rotate(140 300 300)"/>
+    <circle cx="300" cy="212" r="5" fill="#f8fafc" stroke="#d4af37" stroke-width="1.5" transform="rotate(140 300 300)"/>
+    <circle cx="300" cy="300" r="8" fill="url(#gold3)"/>
+
+    <!-- Sapphire Reflection -->
+    <path d="M185 238 A126 126 0 0 1 390 205 L218 390 A126 126 0 0 1 185 238 Z" fill="url(#glass3)"/>
+  </g>
+</svg>
